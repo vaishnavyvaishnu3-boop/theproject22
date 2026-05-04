@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">SUBMIT</button>
+</form>
+
+{% for product in products %}
+<ul>
+    <lil>
+        {{ product.name }}
+{{ product.created_at }}
+    </lil>
+</ul>
+
+{% endfor %}
+
+</body>
+</html>
